@@ -1,0 +1,5 @@
+# RetroBatLauncher Status
+
+I keep watch for new releases of Retrobat and test my launcher after updating, including the current Retrobat 8.4.0 release. Retrobat releases are fairly frequent and few have required any changes to this launcher. If I run across one that requires I make changes to the launcher, or if there are any bug reports you will see a new launcher release.
+
+I run my Retrobat install on an external drive with no issues. The drive is a USB 3.1 Gen 2 (10 Gbps) enclosure and I have tested PS3 games with good performance. The launcher does not need to be run every time to launch Retrobat, but after the first run it adds the machine to a list and skips the checks. There is no harm in running the launcher every time, with the benefit of a launcher version check if it has been updated but the new version has not been run on the machine. If requirements have changed for Retrobat that trigger a launcher update it is advisable to run it once to do system checks again.
